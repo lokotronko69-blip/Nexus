@@ -16,7 +16,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-
+ name: Configurar el entorno de desarrollador MSVC x64
+  uses: ilammy/msvc-dev-cmd@v1
       - name: Configure MSVC x64 developer environment
         uses: ilammy/msvc-dev-cmd@v1
 
