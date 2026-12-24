@@ -22,7 +22,7 @@ android {
     buildConfigField("String", "NEXUS_CERT_PIN_SHA256", "\"$certPin\"")
 
     ndk {
-      abiFilters
+    abiFilters += listOf("armeabi-v7a", "arm64-v8a")
     }
     externalNativeBuild {
       cmake {
